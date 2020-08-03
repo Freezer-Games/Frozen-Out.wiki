@@ -10,4 +10,4 @@ Controles por defecto
 | Equipar item en Inventario      | E            |
 | Continuar diálogo| Espacio    |
 
-\* Incluye coger objetos y hablar con personajes
+\* Incluye recoger objetos y hablar con personajes
