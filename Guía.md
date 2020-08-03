@@ -26,7 +26,7 @@
 * Habla con él para que te deje jugar con sus bolas de nieve
 * Interactúa con la caja de bolas de nieve y haz rodar la bola hasta el borde de la plataforma
   * Esto deja desatendidas las cajas de hielo
-# Final
+## Final
 * Recoge el hielo de las cajas de hielo
   * Ya tienes suficiente para poder salir aunque puedes conseguir más picando
 * Los polos de la mina reaccionan a los eventos que han ocurrido, puede hablar con ellos para ver que dicen
