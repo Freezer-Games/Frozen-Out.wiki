@@ -1,4 +1,4 @@
-# Objetivos guiados
+A continuación se describen los pasos a seguir para terminar la demo (v1.0.0)
 ## Inicio
 * Recoge el pico que hay al inicio
   * Con él puedes ponerte a trabajar picando hielo
@@ -22,7 +22,7 @@
 ## Batidora
 * En la parte de la batidora puedes hacer uso de ella para subir a la plataforma superior
 ## Bombón
-* Arriba verás un polo encerrado en la nieve, ayúdalo a salir con la cuchara
+* Arriba verás un polo encerrado en la nieve, ayúdale a salir con la cuchara
 * Habla con él para que te deje jugar con sus bolas de nieve
 * Interactúa con la caja de bolas de nieve y haz rodar la bola hasta el borde de la plataforma
   * Esto deja desatendidas las cajas de hielo
