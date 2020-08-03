@@ -6,8 +6,8 @@ Controles por defecto
 | Agachado      | Control Izq.  |
 | Interacción*   | F             |
 | Inventario    | Tab           |
-| Seleccionar items en Inventario | AD o Flechas |
-| Equipar item en Inventario      | E            |
+| Seleccionar ítems en Inventario | AD o Flechas |
+| Equipar ítem en Inventario      | E            |
 | Continuar diálogo| Espacio    |
 
 \* Incluye recoger objetos y hablar con personajes
