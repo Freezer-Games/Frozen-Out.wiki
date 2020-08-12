@@ -2,7 +2,7 @@ Bienvenido a la wiki de Frozen Out.
 
 Para probar la demo final sigue estos pasos (en la actualidad solo disponible para Microsoft Windows):
 1. Descarga este archivo<br/>
-    [>Release 1.0.0<](https://github.com/Freezer-Games/Frozen-Out/releases/download/v1.0.0/frozen-out_DATA.v1.0.0.zip)
+    [>Release 1.0.1<](https://github.com/Freezer-Games/Frozen-Out/releases/download/v1.0.1/frozen-out_DATA.v1.0.1.zip)
 2. Extrae su contenido (se puede hacer con un programa como WinRAR o 7-Zip)
 3. Y ejecuta el archivo `FrozenOut.exe`.
 
